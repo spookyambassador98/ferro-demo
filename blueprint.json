@@ -7,7 +7,7 @@
   "steps": [
     { "step": "setSiteLanguage", "language": "ru_RU" },
     { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" }, "options": { "activate": true } },
-    { "step": "installTheme", "themeData": { "resource": "url", "url": "https://raw.githubusercontent.com/spookyambassador98/ferro-demo/main/ferro.zip" }, "options": { "activate": true } },
+    { "step": "installTheme", "themeData": { "resource": "url", "url": "https://raw.githubusercontent.com/spookyambassador98/ferro-demo/v3-preview/ferro.zip" }, "options": { "activate": true } },
     { "step": "wp-cli", "command": "wp ferro seed" }
   ]
 }
